@@ -1,0 +1,8 @@
+# Installer d'abord PyTorch version CPU (plus léger) :
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+ultralytics>=8.3
+opencv-python
+streamlit
+pandas
+lap
+shapely

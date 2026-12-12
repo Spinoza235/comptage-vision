@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+videos/
+resultats/
+apercus/
+anciens/
+*.mp4
+*.pt
+*.csv
+bus.jpg
+resultat.jpg
+correspondance.txt
